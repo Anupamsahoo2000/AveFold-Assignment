@@ -48,7 +48,7 @@
 
     .card {
       width: min(100%, 440px);
-      padding: 32px;
+      padding: 40px 36px 34px;
       text-align: center;
       background: var(--surface);
       border: 1px solid var(--border);
@@ -56,7 +56,7 @@
       box-shadow: var(--shadow);
     }
 
-    .topbar { display: flex; justify-content: flex-end; margin-bottom: 18px; }
+    .topbar { display: flex; justify-content: flex-end; margin-bottom: 28px; }
 
     .theme-toggle {
       display: inline-flex;
@@ -68,36 +68,43 @@
       border: 1px solid var(--border);
       border-radius: 999px;
       font: inherit;
-      font-size: 0.85rem;
+      font-size: 0.9rem;
+      line-height: 1.2;
       cursor: pointer;
     }
 
     .theme-toggle:hover, .theme-toggle:focus-visible { border-color: var(--accent); outline: 3px solid color-mix(in srgb, var(--accent) 25%, transparent); }
 
     .avatar {
-      width: 92px;
-      height: 92px;
+      width: 104px;
+      height: 104px;
       display: grid;
       place-items: center;
-      margin: 0 auto 20px;
+      margin: 0 auto 24px;
       color: #fff;
       background: linear-gradient(135deg, var(--accent), #7a4de8);
       border-radius: 50%;
-      font-size: 2.25rem;
+      font-size: 2.5rem;
       font-weight: 800;
       letter-spacing: 0.04em;
     }
 
-    h1 { margin: 0; font-size: clamp(2rem, 8vw, 2.6rem); letter-spacing: -0.04em; }
-    .role { margin: 10px auto 0; max-width: 330px; color: var(--muted); line-height: 1.55; }
-    .skills { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-top: 26px; }
-    .chip { padding: 8px 13px; color: var(--accent-strong); background: var(--chip-bg); border: 1px solid color-mix(in srgb, var(--accent) 28%, transparent); border-radius: 999px; font-size: 0.9rem; font-weight: 650; }
-    .footer { margin-top: 28px; color: var(--muted); font-size: 0.82rem; }
+    h1 { margin: 0; font-size: clamp(2.25rem, 8vw, 2.8rem); line-height: 1.05; letter-spacing: -0.045em; }
+    .role { margin: 14px auto 0; max-width: 340px; color: var(--muted); font-size: 1rem; line-height: 1.6; }
+    .skills { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 30px; }
+    .chip { padding: 10px 15px; color: var(--accent-strong); background: var(--chip-bg); border: 1px solid color-mix(in srgb, var(--accent) 28%, transparent); border-radius: 999px; font-size: 0.95rem; line-height: 1.2; font-weight: 650; }
+    .footer { margin: 32px auto 0; max-width: 310px; color: var(--muted); font-size: 0.9rem; line-height: 1.5; }
 
     @media (max-width: 420px) {
       body { padding: 14px; }
-      .card { padding: 24px 18px; border-radius: 20px; }
-      .topbar { margin-bottom: 12px; }
+      .card { padding: 28px 18px 26px; border-radius: 20px; }
+      .topbar { margin-bottom: 22px; }
+      .avatar { width: 88px; height: 88px; margin-bottom: 20px; font-size: 2.1rem; }
+      h1 { font-size: 2.25rem; }
+      .role { margin-top: 12px; font-size: 0.95rem; }
+      .skills { margin-top: 24px; gap: 9px; }
+      .chip { padding: 9px 12px; font-size: 0.9rem; }
+      .footer { margin-top: 26px; font-size: 0.85rem; }
     }
   </style>
 </head>
